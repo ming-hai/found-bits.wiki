@@ -32,4 +32,4 @@ or (preferably) run the .\Windows\Driver.py to create it. 1. Run PreBuildOnce.py
 Software
 
 Windows Driver Kit (WDK) must be installed to build the test project. Additional include folders from WDK must be added, additional link folders and libraries must be added. There was a syntax error with some WDK header file inclusion. That is why WDK include folders are added to VC++ Include Directories after default include path. 
-![WinUSBCommTestSettings](https://github.com/ming-hai/found-bits/blob/master/images-folder/WinUSBCommTestSettings.jpg)
+
