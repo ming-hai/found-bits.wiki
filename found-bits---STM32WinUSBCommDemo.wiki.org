@@ -33,3 +33,4 @@ Software
 
 Windows Driver Kit (WDK) must be installed to build the test project. Additional include folders from WDK must be added, additional link folders and libraries must be added. There was a syntax error with some WDK header file inclusion. That is why WDK include folders are added to VC++ Include Directories after default include path. 
 
+[[https://github.com/ming-hai/found-bits/blob/master/images-folder/WinUSBCommTestSettings.jpg]]
